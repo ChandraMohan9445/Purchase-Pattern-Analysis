@@ -104,8 +104,6 @@ communicate.
 
 **Dashboard 1 -- Retail Shopping Analysis**
 
-![Retail Shopping Analysis](Screenshots/Retail Shopping Analysis.png)
-
 Designed to explore overall retail activity, including:
 
 -   Total transactions
@@ -116,8 +114,6 @@ Designed to explore overall retail activity, including:
 -   Country-wise revenue comparison
 
 **Dashboard 2 -- Market Basket Analysis**
-
-![Market Basket Analysis](Screenshots/Market Basket Analysis.png)
 
 Designed to explore product relationships, including:
 
